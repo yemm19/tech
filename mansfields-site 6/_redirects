@@ -1,34 +1,19 @@
-# Redirects: old URLs -> new pages. Works on Netlify and Cloudflare Pages.
-# Format:  /old-path   /new-path   301
+# Redirects: old URLs -> new pages.
+# Old domains (austraflora.com etc.) are redirected in Cloudflare, not here. See README.
 
 # --- old mansfields.net.au paths ---
+/about-us/            /about                  301
+/about-us             /about                  301
 /about/               /about                  301
 /contact/             /contact                301
 /labels/              /labels                 301
 /employment/          /employment             301
 /trials-week/         /trials-week            301
 /charity-partners/    /charity-partners       301
-/about-us/            /about                  301
-/about-us             /about                  301
 /bio-security/        /biosecurity            301
 /bio-security         /biosecurity            301
 /stock-list/          /stocklist              301
 /stock-list           /stocklist              301
 /articles/*           /                       301
-/wp-content/uploads/* /downloads/:splat       301
 /wp-admin/*           /                       301
 /feed/*               /                       301
-
-# --- sister sites (NETLIFY ONLY: add each old domain as a domain alias first) ---
-# Cloudflare Pages ignores these lines; use Cloudflare "Bulk Redirects" instead (see README).
-https://austraflora.com/*                 https://mansfields.net.au/austraflora                  301!
-https://www.austraflora.com/*             https://mansfields.net.au/austraflora                  301!
-https://austraflora.com.au/*              https://mansfields.net.au/austraflora                  301!
-https://instylesucculents.com.au/*        https://mansfields.net.au/instyle-succulents           301!
-https://www.instylesucculents.com.au/*    https://mansfields.net.au/instyle-succulents           301!
-https://rootstockservices.com/*           https://mansfields.net.au/rootstock-services           301!
-https://www.rootstockservices.com/*       https://mansfields.net.au/rootstock-services           301!
-https://rootstockservices.com.au/*        https://mansfields.net.au/rootstock-services           301!
-https://tissuecultureaustralia.com.au/*   https://mansfields.net.au/tissue-culture-australia     301!
-https://www.tissuecultureaustralia.com.au/* https://mansfields.net.au/tissue-culture-australia   301!
-https://www.mansfields.net.au/*           https://mansfields.net.au/:splat                       301!
